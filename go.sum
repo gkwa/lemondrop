@@ -1770,6 +1770,8 @@ github.com/aws/aws-sdk-go-v2/service/ssm v1.84.2 h1:THFK52Hv/cHectZxYkTljBhvioK9
 github.com/aws/aws-sdk-go-v2/service/ssm v1.84.2/go.mod h1:8OAhwzEK2upgUuIRWuCr9HGUtTt/KSch1h7EWUhT+fg=
 github.com/aws/aws-sdk-go-v2/service/ssm v1.84.3 h1:UYw99lmbA+7lgD8vYobuNDIHmr9RK1bMl6MquoS2VYY=
 github.com/aws/aws-sdk-go-v2/service/ssm v1.84.3/go.mod h1:ASW5cEW13M7ndEsud2M/TTygwSBi3oJNh7MJT39Pyd4=
+github.com/aws/aws-sdk-go-v2/service/ssm v1.84.4 h1:HXZpAADJ3Gt7RJz5mDvdPUHJMmn0DouueeDcDx9uuks=
+github.com/aws/aws-sdk-go-v2/service/ssm v1.84.4/go.mod h1:FOWMIP9/T+Xa5Qb1dkqiarXbNOEFscuoI6COCAx/Y08=
 github.com/aws/aws-sdk-go-v2/service/sso v1.15.1 h1:ZN3bxw9OYC5D6umLw6f57rNJfGfhg1DIAAcKpzyUTOE=
 github.com/aws/aws-sdk-go-v2/service/sso v1.15.1/go.mod h1:PieckvBoT5HtyB9AsJRrYZFY2Z+EyfVM/9zG6gbV8DQ=
 github.com/aws/aws-sdk-go-v2/service/sso v1.15.2 h1:JuPGc7IkOP4AaqcZSIcyqLpFSqBWK32rM9+a1g6u73k=
